@@ -61,7 +61,7 @@
   "dependencies": {
     "@babel/runtime": "7.28.4",
     "@devicefarmer/adbkit": "3.3.8",
-    "addons-linter": "9.3.0",
+    "addons-linter": "10.1.0",
     "camelcase": "8.0.0",
     "chrome-launcher": "1.2.0",
     "debounce": "1.2.1",
@@ -120,7 +120,7 @@
     "shelljs": "0.8.5",
     "sinon": "21.0.0",
     "testdouble": "3.20.2",
-    "yauzl": "2.10.0"
+    "yauzl": "3.2.1"
   },
   "author": "Kumar McMillan",
   "license": "MPL-2.0",
